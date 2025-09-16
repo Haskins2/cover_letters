@@ -1,0 +1,113 @@
+%-------------------------
+% Resume in Latex
+% Author : Audric Serador
+% Inspired by: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{fontawesome5}
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+%\usepackage[hidelinks]{hyperref}
+\usepackage[colorlinks=true, urlcolor=Periwinkle, linkcolor=red]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+\usepackage{changepage}
+
+
+
+% Custom font
+\usepackage[default]{lato}
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule\vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------%
+% Custom commands
+\begin{document}
+\include{custom-commands}
+
+%-------------------------------------------%
+%%%%%%  RESUME STARTS HERE  %%%%%
+
+%----------HEADING----------%
+\input{src/0_heading}
+
+\rule{\textwidth}{0.4pt}
+
+\vspace{10pt}
+
+\begin{flushright}
+  \input{src/2_date.tex}
+\end{flushright}
+
+\begin{flushleft}
+  \hspace*{0.3cm}  \large{\textbf{\input{src/1_company_name.tex}}}
+\end{flushleft}
+
+\vspace{5pt}
+
+\hspace*{0.4cm}\input{src/3_hiring_manager.tex}
+
+\vspace{10pt}
+
+\begin{adjustwidth}{0.4cm}{0cm}
+  \input{src/4_opening_para.tex}
+\end{adjustwidth}
+
+\vspace{10pt}
+
+\begin{adjustwidth}{0.4cm}{0cm}
+  \input{src/5_middle_para.tex}
+\end{adjustwidth}
+
+\vspace{10pt}
+
+\begin{adjustwidth}{0.4cm}{0cm}
+  \input{src/6_closing_para.tex}
+\end{adjustwidth}
+
+\vspace{10pt}
+
+\input{src/7_sign_off.tex}
+
+\vspace{50pt}
+
+\rule{\textwidth}{0.4pt}
+
+%-------------------------------------------%
+\end{document}
+
