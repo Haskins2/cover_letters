@@ -1,5 +1,5 @@
 # Fdb version 4
-["pdflatex"] 1758027494.41243 "/Users/stephenhaskins/Documents/CV_MAIN/resume.tex" "resume.pdf" "resume" 1758027495.07296 0
+["pdflatex"] 1758205269.19436 "/Users/stephenhaskins/Documents/CV_MAIN/resume.tex" "resume.pdf" "resume" 1758205269.84191 0
   "/Users/stephenhaskins/Documents/CV_MAIN/resume.tex" 1757685066.28271 2246 3859b2071f1b8dd35b7f09046bd75a52 ""
   "/usr/local/texlive/2025/texmf-dist/fonts/enc/dvips/fontawesome5/fa5brands0.enc" 1622837620 2920 d63721872b8c77041b88e51b8f7c291d ""
   "/usr/local/texlive/2025/texmf-dist/fonts/enc/dvips/fontawesome5/fa5free1.enc" 1622837620 3042 0e2b14b9be7d01075a4c4591d5d1781b ""
@@ -99,14 +99,14 @@
   "/usr/local/texlive/2025/texmf-var/fonts/map/pdftex/updmap/pdftex.map" 1757600413 5467155 19efa205003f9ecad95fbbaa6ff24da1 ""
   "/usr/local/texlive/2025/texmf-var/web2c/pdftex/pdflatex.fmt" 1757600373 3345731 3b48dd14e245d2cd059c25b2dc9906ad ""
   "/usr/local/texlive/2025/texmf.cnf" 1741450484 577 418a7058ec8e006d8704f60ecd22c938 ""
-  "custom-commands.aux" 1758027494.81525 607 a97bb7e242437d80e9ffbd4b082452db "pdflatex"
+  "custom-commands.aux" 1758205269.5944 607 a97bb7e242437d80e9ffbd4b082452db "pdflatex"
   "custom-commands.tex" 1757602680.64406 1189 68773209bd9b3ca44c5fa420a78942e9 ""
-  "resume.aux" 1758027494.99274 309 11c658b69ccf0e22bd7baaee2f367fc5 "pdflatex"
-  "resume.out" 1758027494.81206 0 d41d8cd98f00b204e9800998ecf8427e "pdflatex"
+  "resume.aux" 1758205269.75919 309 11c658b69ccf0e22bd7baaee2f367fc5 "pdflatex"
+  "resume.out" 1758205269.59079 0 d41d8cd98f00b204e9800998ecf8427e "pdflatex"
   "resume.tex" 1757685066.28271 2246 3859b2071f1b8dd35b7f09046bd75a52 ""
   "src/0_heading.tex" 1757603783.2943 552 8fa9a75c8adf90d6f0990a5faaa1a0d0 ""
-  "src/1_company_name.tex" 1758027494.22219 76 db35d76e473f47aeb2af4b4becd73cab ""
-  "src/2_date.tex" 1758025970.71211 17 6b5c3fd44a3faf2426c29f18d611c1bd ""
+  "src/1_company_name.tex" 1758205255.31045 66 c0d84eb49f52b7d22620344a19701eb2 ""
+  "src/2_date.tex" 1758205268.96835 17 48c0d1efe08772096bd269f15d76234f ""
   "src/3_hiring_manager.tex" 1758025970.71214 22 75a13005b1b83d24da4f5f8d68f47f5d ""
   "src/4_opening_para.tex" 1758026408.77292 1034 a6be17f2ac135d9c9ed1a53a94552088 ""
   "src/5_middle_para.tex" 1758027421.98748 1125 9b3e95f9ff0ba8dfbab9efc2ee028899 ""
