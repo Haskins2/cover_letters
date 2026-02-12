@@ -1,5 +1,5 @@
 # Fdb version 4
-["pdflatex"] 1762724241.98521 "/Users/stephenhaskins/Documents/CV_MAIN/resume.tex" "resume.pdf" "resume" 1762724242.57359 0
+["pdflatex"] 1765373867.43946 "/Users/stephenhaskins/Documents/CV_MAIN/resume.tex" "resume.pdf" "resume" 1765373868.04679 2
   "/Users/stephenhaskins/Documents/CV_MAIN/resume.tex" 1762724174.20767 2246 3859b2071f1b8dd35b7f09046bd75a52 ""
   "/usr/local/texlive/2025/texmf-dist/fonts/enc/dvips/fontawesome5/fa5brands0.enc" 1622837620 2920 d63721872b8c77041b88e51b8f7c291d ""
   "/usr/local/texlive/2025/texmf-dist/fonts/enc/dvips/fontawesome5/fa5free1.enc" 1622837620 3042 0e2b14b9be7d01075a4c4591d5d1781b ""
@@ -99,19 +99,19 @@
   "/usr/local/texlive/2025/texmf-var/fonts/map/pdftex/updmap/pdftex.map" 1757600413 5467155 19efa205003f9ecad95fbbaa6ff24da1 ""
   "/usr/local/texlive/2025/texmf-var/web2c/pdftex/pdflatex.fmt" 1757600373 3345731 3b48dd14e245d2cd059c25b2dc9906ad ""
   "/usr/local/texlive/2025/texmf.cnf" 1741450484 577 418a7058ec8e006d8704f60ecd22c938 ""
-  "custom-commands.aux" 1762724242.34131 607 a97bb7e242437d80e9ffbd4b082452db "pdflatex"
+  "custom-commands.aux" 1765373867.81538 607 a97bb7e242437d80e9ffbd4b082452db "pdflatex"
   "custom-commands.tex" 1757602680.64406 1189 68773209bd9b3ca44c5fa420a78942e9 ""
-  "resume.aux" 1762724242.50053 309 11c658b69ccf0e22bd7baaee2f367fc5 "pdflatex"
-  "resume.out" 1762724242.33876 0 d41d8cd98f00b204e9800998ecf8427e "pdflatex"
+  "resume.aux" 1765373867.9765 309 11c658b69ccf0e22bd7baaee2f367fc5 "pdflatex"
+  "resume.out" 1765373867.81258 0 d41d8cd98f00b204e9800998ecf8427e "pdflatex"
   "resume.tex" 1762724174.20767 2246 3859b2071f1b8dd35b7f09046bd75a52 ""
   "src/0_heading.tex" 1762724163.05784 552 8fa9a75c8adf90d6f0990a5faaa1a0d0 ""
-  "src/1_company_name.tex" 1762723269.28737 63 45edf0160d1bc4001a12f53e7c4d9b10 ""
-  "src/2_date.tex" 1762723277.13533 15 77454b951d38b59b816bf354e0bace33 ""
+  "src/1_company_name.tex" 1765373658.59561 61 07fb56249973ba052d2b17c0c997c10a ""
+  "src/2_date.tex" 1765372073.31999 16 174dd97dd1f160583ac76fa482fa6a5e ""
   "src/3_hiring_manager.tex" 1762723280.16731 20 d3bd2650ae802c8d8877510d3368968e ""
-  "src/4_opening_para.tex" 1762723759.26984 977 8dfbb54f8d32488125903475137ed11a ""
-  "src/5_middle_para.tex" 1762724241.79161 1179 7fc3868352f8f26d7ac9e0191f7a4100 ""
-  "src/6_closing_para.tex" 1762724137.46845 171 57087f2267328144ae182f069351d3f7 ""
-  "src/7_sign_off.tex" 1762724165.24947 75 55d0f1112ce318bbda3bddb39a354870 ""
+  "src/4_opening_para.tex" 1765373788.82365 1068 e04360031572a353b3b9d0ab34210efd ""
+  "src/5_middle_para.tex" 1765373856.42499 1234 d4b24b710d87394cd2b1e9e5443dd244 ""
+  "src/6_closing_para.tex" 1765373866.48956 248 bbe7dea61a52876c29cfc992f0b5978d ""
+  "src/7_sign_off.tex" 1762727110.8806 75 55d0f1112ce318bbda3bddb39a354870 ""
   (generated)
   "custom-commands.aux"
   "resume.aux"
@@ -119,3 +119,4 @@
   "resume.out"
   "resume.pdf"
   (rewritten before read)
+  "custom-commands.aux"
